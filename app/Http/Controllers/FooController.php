@@ -10,6 +10,8 @@ class FooController extends Controller
 {
     public function index()
     {
-        return Inertia::render('Foo', []);
+        return Inertia::render('Foo', [
+            'items' => \App\Models\ListItem::all()
+        ]);
     }
 }
