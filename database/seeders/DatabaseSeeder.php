@@ -15,6 +15,13 @@ class DatabaseSeeder extends Seeder
     {
         // User::factory(10)->create();
 
+        for($i = 0; $i <= 5; $i++)
+        {
+            $item = new \App\Models\ListItem();
+            $item->name = 'List Item ' . $i;
+            $item->save();
+        }
+
         User::factory()->create([
             'name' => 'Test User',
             'email' => 'test@example.com',
