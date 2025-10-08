@@ -1,7 +1,7 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\FooController;
 
-Route::get('/', function () {
-    return view('welcome');
-});
+
+Route::get('/', [FooController::class,'index']);
